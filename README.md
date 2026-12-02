@@ -1,13 +1,10 @@
 # Hello, I'm Rafael Evangelista!
-
-- Back-end developer on [Tarmac](https://tarmac.io).
-
  <!--
   ![Status on Github](https://github-readme-stats.vercel.app/api?username=evangelistar&show_icons=true&theme=default) ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=evangelistar&layout=compact&theme=default)
   --->
 
 
-I am a back-end developer with almost a decade of experience. I hold a degree in Computer Science, and throughout my professional journey, I've had the opportunity to contribute to various projects spanning different industries.
+I am a Software Engineer with +8 years of experience. I hold a degree in Computer Science, and throughout my professional journey, I've had the opportunity to contribute to various projects spanning different industries.
 My main hobbies include watching and playing basketball, engaging in table tennis matches, and playing the bass guitar in my free time. These activities help balance my life between a passion for technology and an appreciation for physical and musical pursuits.
 
 My professional experience encompasses projects in the healthcare, marketplace, camera monitoring, digital banking, and payment processing sectors. Over the years, I've utilized a variety of technologies to create efficient and innovative solutions. 
@@ -27,4 +24,4 @@ I am always eager to take on new challenges that allow me to expand my knowledge
  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="html" width="40" height="40"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <hr>
 
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/rafaelevans/)
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/evangelistar/)
